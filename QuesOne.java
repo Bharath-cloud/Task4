@@ -24,3 +24,13 @@ public class QuesOne {
 	}
 
 }
+//OUTPUT
+/*Enter the value of a
+100
+Enter the value of b
+200
+Enter the value of c
+50
+Enter the value of d
+40
+The sum of a and b is greater than sum of c and d*/
